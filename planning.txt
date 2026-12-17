@@ -1,0 +1,4 @@
+Harus Konsisten :
+- Membuat form login sederhana
+- Membuat database user atau anggota
+- Membuat daftar isi menu
